@@ -168,6 +168,52 @@ FeatureAlignForge/
 └── resouse/                       # Resource files (models, data)
 ```
 
+## Dependencies & Attribution
+
+### Teacher Model
+
+This project uses **Qwen3** as the teacher model for distillation. Please refer to:
+
+```bibtex
+@misc{qwen3technicalreport,
+  title={Qwen3 Technical Report},
+  author={Qwen Team},
+  year={2025},
+  eprint={2505.09388},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2505.09388},
+}
+```
+
+### Training Datasets
+
+This project uses two datasets:
+
+**R1 SFT Dataset** (`distill_r1_110k_sft.jsonl`):
+
+```bibtex
+@misc{Chinese-Data-Distill-From-R1,
+  author = {Cong Liu, Zhong Wang, ShengYu Shen, Jialiang Peng, Xiaoli Zhang, ZhenDong Du, YaFang Wang},
+  title = {The Chinese dataset distilled from DeepSeek-R1-671b},
+  year = {2025},
+  publisher = {HuggingFace},
+  howpublished = {\url{https://huggingface.co/datasets/Congliu/Chinese-DeepSeek-R1-Distill-data-110k}},
+}
+```
+
+**Z1_1M Dataset**:
+
+```bibtex
+@misc{z1-1m-dataset,
+  author = {SnifferCaptain},
+  title = {z1-1m},
+  year = {2025},
+  publisher = {ModelScope},
+  howpublished = {\url{https://www.modelscope.cn/datasets/SnifferCaptain/z1-1m}},
+}
+```
+
 ## License
 
 Research purposes only.
